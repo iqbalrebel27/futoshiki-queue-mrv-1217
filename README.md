@@ -1,8 +1,8 @@
 # Futoshiki Queue-MRV Solver
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-C41C83)](https://make.fun/competitions/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20entry-orange)](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
-[![Built for make.fun](https://img.shields.io/badge/built%20for-make.fun-blue)](https://make.fun)
+[![make.fun · u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989](https://make.fun/badge/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989.svg)](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
+[![rank](https://make.fun/badge/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/iqbalrebel27/futoshiki-queue-mrv-1217/rank.svg)](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
+[![reward](https://make.fun/badge/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/iqbalrebel27/futoshiki-queue-mrv-1217/reward.svg)](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
 
 Fast exact solver for batches of Futoshiki puzzles (Latin-square grids with
 inequality clues), written in pure Python 3 (standard library only) as a
